@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 41 (Easy: 15, Medium: 25, Hard: 1)
+Solved: 42 (Easy: 15, Medium: 26, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -28,6 +28,7 @@ Solved: 41 (Easy: 15, Medium: 25, Hard: 1)
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-10-07 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-09-22 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-10-04 |
+| 240 | [Search a 2D Matrix II](240-search-a-2d-matrix-ii/) | Medium | 2027-01-01 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-09-22 |
 | 367 | [Valid Perfect Square](367-valid-perfect-square/) | Easy | 2026-10-04 |
 | 410 | [Split Array Largest Sum](410-split-array-largest-sum/) | Hard | 2026-10-11 |
